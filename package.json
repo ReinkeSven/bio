@@ -1,6 +1,6 @@
 {
   "name": "bio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Lern-App Biologie 8. Klasse: Fotosynthese, Zellen, Mikroskop, Laubblatt, Zellatmung",
   "type": "module",

@@ -339,10 +339,9 @@ export const TOPICS = [
   {
     id: 'mikro',
     title: 'Das Lichtmikroskop',
-    short: 'Buch S. 18–19: Bau, Bedienung, Zeichnen',
+    short: 'Buch S. 18–19: Bau und Bedienung',
     tldr: [
       'Teile: Okular, Tubus, Objektivrevolver, Objektiv, Objekttisch, Blende, Triebrad, Leuchte, Stativ und Fuß.',
-      '<b>Gesamtvergrößerung = Okular · Objektiv</b>, z. B. 10 · 40 = 400-fach.',
       'Mit kleinstem Objektiv anfangen. Bild ist <b>seitenverkehrt und steht auf dem Kopf</b>.',
     ],
     learn: [
@@ -361,7 +360,6 @@ export const TOPICS = [
         'Das Objekt muss <b>dünn und durchsichtig</b> sein, damit Licht hindurchgeht.',
         'Es liegt auf einer Glasplatte, dem <b>Objektträger</b>, und wird mit einem <b>Deckgläschen</b> abgedeckt.',
       ] },
-      { h: 'Vergrößerung berechnen', key: 'Gesamtvergrößerung = Vergrößerung Okular · Vergrößerung Objektiv', ex: 'Okular 10-fach, Objektiv 40-fach: 10 · 40 = 400-fach<br>Schulmikroskope: bis etwa 400-fach. Forschungsmikroskope: bis 2000-fach.', warn: 'Malnehmen, nicht addieren! 10 + 40 = 50 ist falsch.' },
       { h: 'Bedienung in 6 Schritten', steps: [
         '<b>Transport:</b> eine Hand am Stativ, die andere unter dem Fuß.',
         '<b>Vorbereitung:</b> Strom anschließen, Licht an, <b>kleinstes Objektiv</b> über die Öffnung drehen.',
@@ -370,17 +368,9 @@ export const TOPICS = [
         '<b>Helligkeit und Kontrast</b> mit der Blende einstellen.',
         '<b>Geeignete Stelle suchen:</b> Objektträger verschieben. Das Bild ist seitenverkehrt und steht auf dem Kopf.',
       ], warn: 'Beim Heranfahren seitlich schauen: Das Objektiv darf den Objektträger nicht berühren.' },
-      { h: 'Mikroskopische Zeichnung: 5 Regeln', steps: [
-        'Weißes, unliniertes Papier; groß zeichnen, mindestens eine halbe DIN-A4-Seite.',
-        'Nur mit Bleistift, klare durchgehende Linien.',
-        'Nur zeichnen, was du wirklich siehst und was wichtig ist.',
-        'Beschriftungsstriche mit dem Lineal, sie dürfen sich nicht kreuzen.',
-        'Oben angeben: Objekt, Vergrößerung, Vorbehandlung (z. B. Färbung), Datum, Name.',
-      ] },
     ],
     merk: [
       'Teile des Lichtmikroskops: Okular, Tubus, Objektivrevolver, Objektiv, Objekttisch, Blende, Triebrad, Mikroskopleuchte, Stativ und Fuß.',
-      'Gesamtvergrößerung = Vergrößerung des Okulars · Vergrößerung des Objektivs.',
       'Man beginnt immer mit dem Objektiv mit der kleinsten Vergrößerung.',
       'Das mikroskopische Bild ist seitenverkehrt und steht auf dem Kopf.',
     ],
@@ -396,11 +386,7 @@ export const TOPICS = [
         ch('Wie heißt das dünne Glasplättchen, das das Objekt abdeckt?', ['Deckgläschen', 'Objektträger', 'Blende'], 0, 'Das Objekt liegt auf dem Objektträger und wird mit dem Deckgläschen abgedeckt.'),
         ch('Wie erscheint das Bild im Mikroskop?', ['Seitenverkehrt und auf dem Kopf', 'Genau wie in Wirklichkeit', 'Nur auf dem Kopf, nicht seitenverkehrt'], 0, 'Schiebst du den Objektträger nach links, wandert das Bild nach rechts.'),
         ch('Warum schaut man beim Hochfahren des Objekttisches von der Seite?', ['Damit das Objektiv den Objektträger nicht berührt', 'Damit das Licht besser wird', 'Damit man das Bild schneller findet'], 0, 'Sonst kann das Deckgläschen oder das Objektiv kaputtgehen.'),
-        rf('Bei einer mikroskopischen Zeichnung darf man mit Buntstiften schattieren.', false, 'Nur Bleistift und klare, durchgehende Linien.'),
-        rf('Beschriftungsstriche zieht man mit dem Lineal, und sie dürfen sich nicht kreuzen.', true, 'Regel 4 der mikroskopischen Zeichnung.'),
-        ch('Was gehört NICHT in die Kopfzeile einer mikroskopischen Zeichnung?', ['Die Uhrzeit', 'Die Vergrößerung', 'Das Objekt'], 0, 'Oben stehen Objekt, Vergrößerung, Vorbehandlung, Datum und Name.'),
       ] },
-      { id: 'mik-vergr', title: 'Vergrößerung berechnen', scaffold: true, gens: [['magnif', 5]] },
       { id: 'mik-bedienung', title: 'Bedienung: Reihenfolge', items: [
         ord('Bring die Bedienung des Mikroskops in die richtige Reihenfolge.', [
           'Mikroskop am Stativ und unter dem Fuß tragen',
@@ -609,7 +595,7 @@ export const TOPICS = [
         'Stärkenachweis: Entfärben, Iodlösung, blau-schwarz?',
         'Pflanzenzelle zeichnen und beschriften (6 Bestandteile)?',
         'Unabhängige/abhängige Variable, Konstante, Kontrollgruppe an einem Beispiel?',
-        'Mikroskop beschriften, Vergrößerung = Okular · Objektiv, Bedienung in Schritten?',
+        'Mikroskop beschriften, Bedienung in Schritten?',
         'Blattquerschnitt beschriften, jede Schicht mit Aufgabe?',
         'Schließzellen erklären (prall = offen)?',
         'Autotroph und heterotroph, aufbauend und abbauend?',
@@ -618,11 +604,10 @@ export const TOPICS = [
     merk: [
       'Fotosynthese: Wasser + Kohlenstoffdioxid → Sauerstoff + Glukose (Lichtenergie).',
       'Zellatmung: Glukose + Sauerstoff → Kohlenstoffdioxid + Wasser (Energie wird frei).',
-      'Gesamtvergrößerung = Okular · Objektiv.',
     ],
     exercises: [
       { id: 'ka-a', title: 'Probe-KA (20 Aufgaben)', mix: true,
-        gens: [['equation', 2], ['label', 1, 'cell'], ['label', 1, 'micro'], ['label', 1, 'leaf'], ['variables', 1], ['magnif', 1], ['tissue', 1]],
+        gens: [['equation', 2], ['label', 1, 'cell'], ['label', 1, 'micro'], ['label', 1, 'leaf'], ['variables', 1], ['tissue', 2]],
         pick: [['fs-versuche', 3], ['zelle-aufgaben', 2], ['mik-teile', 2], ['blatt-spalt', 2], ['blatt-sf', 1], ['za-begriffe', 2]] },
       { id: 'ka-b', title: 'Kurztest Beschriften (6 Aufgaben)', mix: true,
         gens: [['label', 2, 'cell'], ['label', 2, 'micro'], ['label', 2, 'leaf']] },

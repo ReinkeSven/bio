@@ -24,16 +24,6 @@ test('Prüfen: Eingabe, Auswahlfelder, Reihenfolge', () => {
   assert.ok(!checkOrder({ a: ['a', 'b', 'c'] }, [0, 1]));
 });
 
-test('Vergrößerung: Okular mal Objektiv', () => {
-  const rand = seeded(3);
-  for (let k = 0; k < 200; k++) {
-    const it = GEN.magnif(rand, k % 3);
-    const [a, b] = it.steps[1].replace(/\u202f/g, '').split(' = ')[0].split(/ [·:] /).map(Number);
-    assert.equal(it.a, it.steps[1].includes('·') ? a * b : a / b);
-    assert.ok(Number.isInteger(it.a));
-  }
-});
-
 test('Abbildungen und Inhaltsdaten passen zusammen', () => {
   for (const name of ['cell', 'micro', 'leaf']) {
     assert.deepEqual([...DATA.figs[name].parts].sort(), [...figParts(name)].sort(), name);

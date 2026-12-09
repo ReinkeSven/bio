@@ -55,29 +55,12 @@ export function shuffle(arr, rand) {
 /* ---------- Aufgabengeneratoren ----------
    Aufgaben sind Datenobjekte:
    choice:  { kind, q, fig?, opts: [Text], a, why }
-   input:   { kind, q, a, tol?, unit?, show, steps, why? }
    selects: { kind, q, fig?, rows: [{ label, num?, a }], opts: [Text], why? }   je Zeile ein Auswahlfeld
    order:   { kind, q, a: [Schritte in richtiger Reihenfolge], why? }
    fig: { svg: Name, nums?: { Teil: Nummer } } oder { code: Text }; gezeichnet wird in der Oberfläche.
    Signatur: GEN[name](rand, Stufe 0..2, data, arg). data kommt aus content.js. */
 
-const OKULAR = [5, 10, 10, 10, 15];
-const OBJEKTIV = [4, 10, 40, 60, 100];
-
 export const GEN = {
-  /** Gesamtvergrößerung = Okular · Objektiv, auf Stufe 2 auch rückwärts */
-  magnif(rand, lvl) {
-    const ok = pick(rand, OKULAR), ob = pick(rand, OBJEKTIV), tot = ok * ob;
-    if (lvl < 2 || rand() < 0.5) {
-      return { kind: 'input', q: `Okular ${ok}-fach, Objektiv ${ob}-fach. Wie stark ist das Bild insgesamt vergrößert?`,
-        hint: lvl === 0 ? 'Gesamtvergrößerung = Okular · Objektiv' : '', a: tot, unit: '-fach', show: `${fmt(tot)}-fach`,
-        steps: [`Gesamtvergrößerung = Okular · Objektiv`, `${ok} · ${ob} = ${fmt(tot)}`] };
-    }
-    return { kind: 'input', q: `Du willst eine ${fmt(tot)}-fache Vergrößerung. Dein Okular vergrößert ${ok}-fach. Welches Objektiv brauchst du?`,
-      a: ob, unit: '-fach', show: `${ob}-fach`,
-      steps: [`Okular · Objektiv = Gesamt, also Objektiv = Gesamt : Okular`, `${fmt(tot)} : ${ok} = ${ob}`] };
-  },
-
   /** Abbildung beschriften: Stufe 0 drei Teile, Stufe 1 fünf, Stufe 2 alle */
   label(rand, lvl, data, fig) {
     const parts = data.figs[fig].parts;
