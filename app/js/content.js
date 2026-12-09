@@ -31,7 +31,7 @@ export const DATA = {
     micro: {
       title: 'Lichtmikroskop',
       parts: ['Okular', 'Tubus', 'Objektivrevolver', 'Stativ', 'Objektiv', 'Objekttisch', 'Blende', 'Triebrad', 'Mikroskopleuchte', 'Fuß'],
-      distract: ['Deckgläschen', 'Lupe'],
+      distract: ['Spiegel', 'Lupe'],
       fn: {
         Okular: 'Linse, durch die man schaut; vergrößert das Bild',
         Tubus: 'Röhre mit dem Okular am oberen Ende',
@@ -140,11 +140,6 @@ export const TOPICS = [
         '<b>Erklärung:</b> Fotosynthese braucht den grünen Blattfarbstoff <b>Chlorophyll</b>. Er nimmt die Sonnenenergie auf.',
         'Alle grünen Pflanzenteile können Fotosynthese betreiben, Hauptort sind die Laubblätter.',
       ] },
-      { h: 'Rote Blätter (Blutbuche, Abb. 06)', list: [
-        'Trennt man die Farbstoffe eines roten Blattes, findet man <b>auch Chlorophyll</b> und einen roten Farbstoff.',
-        'Der rote Farbstoff überdeckt das Grün. Die Blutbuche betreibt trotzdem Fotosynthese.',
-        'Der rote Farbstoff schützt das Blatt vor zu starker Sonne.',
-      ] },
       { h: 'Nachweisreaktionen', tag: 'Arbeitsblatt', table: { head: ['Stoff', 'Nachweis', 'positiv, wenn …'], rows: [
         ['Stärke', 'Iod-Kaliumiodid-Lösung (Lugolsche Lösung)', 'blau-schwarz bis violett'],
         ['Sauerstoff', 'Glimmspanprobe', 'glimmender Span flammt auf'],
@@ -185,7 +180,6 @@ export const TOPICS = [
         ch('Womit weist man Stärke nach?', ['Iodlösung (färbt blau-schwarz)', 'Kalkwasser (wird trüb)', 'Glimmspan (flammt auf)'], 0, 'Iod-Kaliumiodid-Lösung färbt Stärke blau-schwarz bis violett.'),
         ch('Womit weist man Sauerstoff nach?', ['Glimmspanprobe', 'Iodlösung', 'Kalkwasser'], 0, 'Ein glimmender Span flammt in Sauerstoff auf.'),
         ch('Womit weist man Kohlenstoffdioxid nach?', ['Kalkwasser wird trüb', 'Iodlösung wird blau', 'Glimmspan flammt auf'], 0, 'Kalkwasserprobe.'),
-        ch('Eine Blutbuche hat dunkelrote Blätter. Kann sie Fotosynthese betreiben?', ['Ja, ein roter Farbstoff überdeckt nur das Chlorophyll.', 'Nein, sie hat kein Chlorophyll.', 'Nur im Herbst.'], 0, 'Die Blätter enthalten Chlorophyll. Der rote Farbstoff schützt vor zu starker Sonne.'),
         ch('Wofür nutzt die Pflanze die Glukose?', ['Zum Wachsen, für andere Lebensvorgänge und zur Stärkebildung', 'Nur, um Sauerstoff herzustellen', 'Gar nicht, sie gibt sie ab'], 0, 'Mit Glukose wächst die Pflanze und bildet z. B. Früchte. Überschuss wird als Stärke gespeichert.'),
       ] },
       { id: 'fs-ablauf', title: 'Ablauf Stärketest', items: [
@@ -203,16 +197,17 @@ export const TOPICS = [
   {
     id: 'zelle',
     title: 'Pflanzen sind aus Zellen aufgebaut',
-    short: 'Buch S. 14–15: Zellbestandteile, Schemazeichnung',
+    short: 'Buch S. 14–15: Zellbestandteile beschriften',
     tldr: [
       'Bestandteile der Pflanzenzelle: <b>Zellwand, Zellmembran, Zellplasma, Zellkern, Vakuole, Chloroplasten</b>.',
       'Zellkern steuert, Chloroplasten machen Fotosynthese, Zellwand gibt Stabilität.',
-      'Abgegrenzte Räume in der Zelle heißen <b>Kompartimente</b>.',
+      'Beschriften können: Schema (Abb. 03) und Mikroskopbilder von Wasserpest und Zwiebel (Abb. 01, 02).',
     ],
     learn: [
-      { h: 'Blätter bestehen aus Zellen', list: [
-        'Unter dem Mikroskop sieht ein Blatt der <b>Wasserpest</b> wie eine Mauer aus: fast rechteckige Einheiten in versetzten Reihen.',
-        'Diese Einheiten heißen <b>Zellen</b>.',
+      { h: 'Zellen im Mikroskop (Abb. 01 und 02)', list: [
+        '<b>Wasserpest-Blatt (Abb. 01):</b> fast rechteckige Zellen wie Mauersteine. Die vielen grünen Körnchen sind <b>Chloroplasten</b>, meist am Rand. Die durchsichtige Kugel ist der <b>Zellkern</b>. Die Umrandung ist die <b>Zellwand</b>.',
+        '<b>Rote Küchenzwiebel (Abb. 02):</b> Die rot gefärbte Fläche ist die <b>Vakuole</b>, sie füllt fast die ganze Zelle. Der schmale helle Saum daneben ist das <b>Zellplasma</b>.',
+        'Die <b>Zellmembran</b> liegt innen an der Zellwand und ist im Lichtmikroskop kaum zu sehen.',
       ] },
       { h: 'Die Pflanzenzelle (Schema)', fig: 'cell', table: { head: ['Bestandteil', 'Aufgabe / Merkmal'], rows: [
         ['<b>Zellwand</b>', 'Fasern aus Zellulose, gibt Stabilität'],
@@ -222,32 +217,10 @@ export const TOPICS = [
         ['<b>Vakuole</b>', 'füllt den größten Teil der Zelle, mit Zellsaft gefüllt, von einer Biomembran umgeben'],
         ['<b>Chloroplasten</b>', 'kleine grüne Körperchen mit Chlorophyll; hier läuft die Fotosynthese ab'],
       ] } },
-      { h: 'Warum liegen die Chloroplasten am Rand?', key: 'Weil die große Vakuole die Mitte der Zelle ausfüllt.', list: [
-        'In der Wasserpest sieht die Mitte farblos aus. In der <b>roten Küchenzwiebel</b> ist die Vakuole rot gefärbt und daher gut zu sehen.',
-        'Das Zellplasma mit Chloroplasten und Zellkern bleibt als schmaler Saum am Rand.',
-      ] },
-      { h: 'Kompartimente und Membranen', list: [
-        'Zellen haben abgegrenzte Räume mit bestimmten Aufgaben: <b>Kompartimente</b> (z. B. Zellkern, Chloroplasten, Vakuole).',
-        'Abgegrenzt werden sie durch dünne Häutchen, die <b>Biomembranen</b>.',
-        'Die Biomembran um das Zellplasma heißt <b>Zellmembran</b>.',
-      ] },
-      { h: 'Ebenen im Mikroskop', list: [
-        'Das Lichtmikroskop zeigt immer nur <b>eine Ebene</b> scharf.',
-        'Stellt man nacheinander verschiedene Ebenen scharf, sieht man verschiedene Bestandteile.',
-        'Erst alle Ebenen zusammen ergeben ein dreidimensionales Bild der Zelle.',
-      ] },
-      { h: 'Schemazeichnung anfertigen (Aufgabe S. 15)', steps: [
-        'Rechteck mit abgerundeten Ecken und doppelter Linie: Zellwand.',
-        'Direkt innen eine dünne Linie: Zellmembran.',
-        'Große Vakuole in die Mitte.',
-        'Zellkern und mehrere Chloroplasten an den Rand ins Zellplasma.',
-        'Mit Lineal beschriften, Striche dürfen sich nicht kreuzen.',
-      ] },
     ],
     merk: [
       'Pflanzen bestehen aus Zellen.',
       'Bestandteile der Pflanzenzelle: Zellwand (Stabilität), Zellmembran (Abgrenzung), Zellplasma (Grundsubstanz), Zellkern (Steuerung), Vakuole (Zellsaft), Chloroplasten (Fotosynthese).',
-      'Abgegrenzte Räume mit bestimmten Aufgaben heißen Kompartimente. Sie sind von Biomembranen umgeben.',
     ],
     exercises: [
       { id: 'zelle-beschriften', title: 'Pflanzenzelle beschriften', scaffold: true, gens: [['label', 3, 'cell']] },
@@ -257,11 +230,13 @@ export const TOPICS = [
         ch('Was gibt der Pflanzenzelle Stabilität?', ['Die Zellwand aus Zellulose', 'Die Zellmembran', 'Das Zellplasma'], 0, 'Die Zellwand enthält Fasern aus Zellulose.'),
         ch('Was füllt den größten Teil einer Pflanzenzelle aus?', ['Die Vakuole', 'Der Zellkern', 'Die Chloroplasten'], 0, 'Bei der roten Zwiebel sieht man sie gut, weil sie rot gefärbt ist.'),
         ch('Wie heißt das dünne Häutchen um die Vakuole?', ['Biomembran', 'Zellwand', 'Kutikula'], 0, 'Biomembranen grenzen Räume in der Zelle ab.'),
-        ch('Warum liegen die Chloroplasten meist am Rand der Zelle?', ['Weil die Vakuole die Mitte ausfüllt', 'Weil dort mehr Wasser ist', 'Weil der Zellkern sie wegdrückt'], 0, 'Die große Vakuole lässt nur einen schmalen Saum Zellplasma übrig.'),
         ch('Warum ist die Zellmembran im Lichtmikroskop kaum zu sehen?', ['Sie liegt der Zellwand von innen eng an.', 'Sie ist durchsichtig grün.', 'Es gibt sie nur in Tierzellen.'], 0, 'Membran und Zellwand liegen direkt aufeinander.'),
-        ch('Was sind Kompartimente?', ['Abgegrenzte Räume in der Zelle mit bestimmten Aufgaben', 'Die Zellen eines Blattes', 'Die Teile eines Mikroskops'], 0, 'Beispiele: Zellkern, Chloroplasten, Vakuole.'),
+        ch('Mikroskopbild Wasserpest: Was sind die vielen kleinen grünen Körnchen?', ['Chloroplasten', 'Zellkerne', 'Vakuolen'], 0, 'Chloroplasten enthalten den grünen Farbstoff Chlorophyll.'),
+        ch('Mikroskopbild Wasserpest: Was ist die große, kugelförmige, durchsichtige Struktur?', ['Zellkern', 'Chloroplast', 'Zellwand'], 0, 'Der Zellkern ist relativ groß, kugelförmig und durchsichtig.'),
+        ch('Mikroskopbild rote Zwiebel: Was ist die große rot gefärbte Fläche?', ['Vakuole', 'Zellkern', 'Zellwand'], 0, 'Die Vakuole ist mit einem roten Farbstoff gefüllt und dadurch sichtbar.'),
+        ch('Mikroskopbild rote Zwiebel: Was ist der schmale helle Saum neben der roten Fläche?', ['Zellplasma', 'Vakuole', 'Chloroplast'], 0, 'Das Zellplasma umgibt die Vakuole.'),
+        ch('Mikroskopbild Wasserpest: Die Zellen sehen aus wie Mauersteine. Was bildet die Umrandung jeder Zelle?', ['Zellwand', 'Vakuole', 'Zellkern'], 0, 'Die Zellwand gibt der Zelle Form und Stabilität.'),
         ch('In welchem Bestandteil liegen Zellkern und Chloroplasten?', ['Im Zellplasma', 'In der Vakuole', 'In der Zellwand'], 0, 'Das Zellplasma ist die Grundsubstanz der Zelle.'),
-        rf('Im Lichtmikroskop sieht man immer nur eine Ebene der Zelle scharf.', true, 'Darum stellt man nacheinander verschiedene Ebenen scharf.'),
       ] },
     ],
   },
@@ -356,10 +331,6 @@ export const TOPICS = [
         ['<b>Mikroskopleuchte</b>', 'durchleuchtet das Objekt'],
         ['<b>Stativ und Fuß</b>', 'halten alle Teile; am Stativ trägt man das Mikroskop'],
       ] } },
-      { h: 'Objekt vorbereiten', list: [
-        'Das Objekt muss <b>dünn und durchsichtig</b> sein, damit Licht hindurchgeht.',
-        'Es liegt auf einer Glasplatte, dem <b>Objektträger</b>, und wird mit einem <b>Deckgläschen</b> abgedeckt.',
-      ] },
       { h: 'Bedienung in 6 Schritten', steps: [
         '<b>Transport:</b> eine Hand am Stativ, die andere unter dem Fuß.',
         '<b>Vorbereitung:</b> Strom anschließen, Licht an, <b>kleinstes Objektiv</b> über die Öffnung drehen.',
@@ -382,10 +353,8 @@ export const TOPICS = [
         ch('Wozu dient der Objektivrevolver?', ['Verschiedene Objektive über das Objekt drehen', 'Das Bild scharf stellen', 'Das Objekt beleuchten'], 0, 'So wechselt man die Vergrößerung.'),
         ch('Wie trägt man ein Mikroskop richtig?', ['Eine Hand am Stativ, eine unter dem Fuß', 'Am Tubus mit einer Hand', 'Am Objekttisch mit beiden Händen'], 0, 'So kann nichts abbrechen oder herunterfallen.'),
         ch('Mit welchem Objektiv beginnt man?', ['Mit der kleinsten Vergrößerung', 'Mit der größten Vergrößerung', 'Egal'], 0, 'So findet man das Objekt leichter und nichts stößt an.'),
-        ch('Warum muss das Objekt dünn und durchsichtig sein?', ['Damit es von Licht durchstrahlt wird', 'Damit es auf den Objekttisch passt', 'Damit es nicht trocknet'], 0, 'Die Leuchte durchleuchtet das Objekt von unten.'),
-        ch('Wie heißt das dünne Glasplättchen, das das Objekt abdeckt?', ['Deckgläschen', 'Objektträger', 'Blende'], 0, 'Das Objekt liegt auf dem Objektträger und wird mit dem Deckgläschen abgedeckt.'),
         ch('Wie erscheint das Bild im Mikroskop?', ['Seitenverkehrt und auf dem Kopf', 'Genau wie in Wirklichkeit', 'Nur auf dem Kopf, nicht seitenverkehrt'], 0, 'Schiebst du den Objektträger nach links, wandert das Bild nach rechts.'),
-        ch('Warum schaut man beim Hochfahren des Objekttisches von der Seite?', ['Damit das Objektiv den Objektträger nicht berührt', 'Damit das Licht besser wird', 'Damit man das Bild schneller findet'], 0, 'Sonst kann das Deckgläschen oder das Objektiv kaputtgehen.'),
+        ch('Warum schaut man beim Hochfahren des Objekttisches von der Seite?', ['Damit das Objektiv den Objektträger nicht berührt', 'Damit das Licht besser wird', 'Damit man das Bild schneller findet'], 0, 'Sonst können Objektträger oder Objektiv kaputtgehen.'),
       ] },
       { id: 'mik-bedienung', title: 'Bedienung: Reihenfolge', items: [
         ord('Bring die Bedienung des Mikroskops in die richtige Reihenfolge.', [
@@ -426,7 +395,7 @@ export const TOPICS = [
         ['<b>obere Epidermis</b>', 'lückenlos, verdickte Zellwände, keine Chloroplasten', 'Schutz nach außen, lässt Licht durch'],
         ['<b>Palisadengewebe</b>', 'lang gestreckt, dicht nebeneinander, sehr viele Chloroplasten, fast lückenlos', 'Hauptort der Fotosynthese: viel Licht wird genutzt'],
         ['<b>Schwammgewebe</b>', 'rundlich-ovale Zellen, wenige Chloroplasten, große luftgefüllte Zwischenräume', 'Gasaustausch: Luftverteilungssystem bis zu den Spaltöffnungen'],
-        ['<b>Blattader</b>', 'Leitungsbahnen', 'Stoffverteilung (Wasser, Mineralstoffe, Zucker)'],
+        ['<b>Blattader</b>', 'Leitungsbahnen', 'Stoffverteilung: verteilen das Wasser im ganzen Blatt'],
         ['<b>untere Epidermis</b>', 'Schutzschicht mit regelmäßigen Öffnungen', 'enthält die Spaltöffnungen'],
         ['<b>Spaltöffnungen</b>', 'Spalt zwischen zwei Schließzellen', 'Gasaustausch und Transpiration'],
       ] } },
@@ -438,7 +407,6 @@ export const TOPICS = [
       { h: 'Spaltöffnungen: Gasaustausch und Transpiration', list: [
         'Durch die Spaltöffnungen kommt <b>Kohlenstoffdioxid</b> für die Fotosynthese ins Blatt.',
         'Gleichzeitig entweicht <b>Wasserdampf</b>, weil die Luft im Schwammgewebe sehr feucht ist. Diese Wasserdampfabgabe heißt <b>Transpiration</b>.',
-        'Transpiration zieht Wasser nach: Es entsteht ein <b>Wasserstrom von der Wurzel bis zu den Blättern</b>, der die Mineralstoffe aus dem Boden mitnimmt.',
         'Problem: Bei Wassermangel würde die Pflanze verwelken. Lösung: Spaltöffnungen können sich <b>schließen</b>.',
       ] },
       { h: 'Wie Schließzellen funktionieren', fig: 'stoma', list: [
@@ -447,7 +415,7 @@ export const TOPICS = [
         '<b>Viel Wasser:</b> Schließzellen sind prall, die dünnen Wände wölben sich nach außen. Die Zellen krümmen sich bohnenförmig: Spalt <b>offen</b>.',
         '<b>Wassermangel:</b> Schließzellen werden schlaff und gerade: Spalt <b>geschlossen</b>.',
       ], ex: 'Struktur: ungleich dicke Zellwände. Funktion: Öffnen und Schließen je nach Wassergehalt.' },
-      { h: 'Basiskonzept Struktur und Funktion', key: 'Der Bau (Struktur) eines Gewebes passt zu seiner Aufgabe (Funktion).', list: [
+      { h: 'Warum der Bau zur Aufgabe passt', key: 'Der Bau (Struktur) eines Gewebes passt zu seiner Aufgabe (Funktion).', list: [
         'Schwammgewebe hat viele Zwischenräume → guter Gasaustausch.',
         'Palisadengewebe hat keine Zwischenräume → kein Licht geht ungenutzt verloren.',
         'Schwammgewebe hat wenige Chloroplasten → unten kommt wenig Licht an, mehr wären Verschwendung.',
@@ -466,7 +434,6 @@ export const TOPICS = [
       'Palisadengewebe: Hauptort der Fotosynthese. Schwammgewebe: Gasaustausch.',
       'Spaltöffnungen dienen dem Gasaustausch und der Transpiration (Wasserdampfabgabe).',
       'Schließzellen: prall mit Wasser → Spalt offen; Wassermangel → Spalt geschlossen.',
-      'Basiskonzept Struktur und Funktion: Der Bau einer Struktur passt zu ihrer Aufgabe.',
     ],
     exercises: [
       { id: 'blatt-beschriften', title: 'Blattquerschnitt beschriften', scaffold: true, gens: [['label', 3, 'leaf']] },
@@ -474,10 +441,10 @@ export const TOPICS = [
       { id: 'blatt-spalt', title: 'Spaltöffnungen und Transpiration', mix: true, items: [
         ch('Was gelangt durch die Spaltöffnungen ins Blatt?', ['Kohlenstoffdioxid', 'Wasser aus dem Boden', 'Glukose'], 0, 'CO₂ wird für die Fotosynthese gebraucht.'),
         ch('Was ist Transpiration?', ['Die Abgabe von Wasserdampf über die Blätter', 'Die Aufnahme von Licht', 'Der Transport von Stärke'], 0, 'Wasserdampf entweicht durch die Spaltöffnungen.'),
-        ch('Wozu ist die Transpiration gut?', ['Sie zieht Wasser mit Mineralstoffen von der Wurzel bis in die Blätter.', 'Sie stellt Glukose her.', 'Sie schützt vor Sonne.'], 0, 'Es entsteht ein Wasserstrom durch die ganze Pflanze.'),
         ch('Schließzellen sind prall mit Wasser gefüllt. Was passiert?', ['Sie krümmen sich bohnenförmig, der Spalt öffnet sich.', 'Sie werden gerade, der Spalt schließt sich.', 'Sie platzen.'], 0, 'Die dünnen Außenwände wölben sich nach außen.'),
         ch('Was passiert bei Wassermangel?', ['Die Schließzellen werden gerade, der Spalt schließt sich.', 'Der Spalt öffnet sich weit.', 'Die Kutikula löst sich.'], 0, 'So verliert die Pflanze weniger Wasser.'),
         ch('Welche Zellwände der Schließzellen sind dick?', ['Die Wände direkt am Spalt', 'Die Außenwände', 'Alle gleich dick'], 0, 'Die ungleich dicken Wände sorgen für die Krümmung.'),
+        ch('Welche Bedeutung haben die Spaltöffnungen für die Fotosynthese?', ['Durch sie gelangt Kohlenstoffdioxid ins Blatt.', 'In ihnen wird Glukose gebildet.', 'Sie speichern Stärke.'], 0, 'Ohne CO₂ keine Fotosynthese. Geschlossene Spaltöffnungen bremsen also auch die Fotosynthese.'),
         ch('Wo liegen die meisten Spaltöffnungen?', ['In der unteren Epidermis', 'In der oberen Epidermis', 'Im Palisadengewebe'], 0, 'Die untere Epidermis hat regelmäßige Öffnungen.'),
         ch('Warum entweicht durch die Spaltöffnungen Wasserdampf?', ['Die Luft im Schwammgewebe ist sehr feucht.', 'Die Kutikula drückt Wasser heraus.', 'Die Palisaden sind voller Wasser.'], 0, 'Feuchte Luft im Blatt, trockenere Luft außen.'),
         ch('Was würde ohne Schließen der Spaltöffnungen bei Trockenheit passieren?', ['Die Pflanze würde verwelken.', 'Die Pflanze würde schneller wachsen.', 'Nichts.'], 0, 'Sie verlöre zu viel Wasser.'),
@@ -489,7 +456,6 @@ export const TOPICS = [
         ch('Warum sind die Palisadenzellen lang gestreckt und stehen senkrecht?', ['Licht dringt tief ein, ohne viele Zellwände zu durchqueren.', 'Damit sie mehr Wasser speichern.', 'Damit das Blatt dicker wird.'], 0, 'So betreiben auch die unteren Chloroplasten Fotosynthese.'),
         ch('Welche Aufgabe hat die Kutikula?', ['Sie vermindert den Wasserverlust.', 'Sie macht Fotosynthese.', 'Sie öffnet die Spaltöffnungen.'], 0, 'Wachs lässt kaum Wasser durch.'),
         ch('Welche Merkmale der oberen Epidermis begünstigen ihre Schutzfunktion?', ['Kutikula, verdickte Zellwände, keine Zellzwischenräume', 'Viele Chloroplasten und Lufträume', 'Spaltöffnungen und Blattadern'], 0, 'Lückenlos und mit Wachsschicht: guter Schutz.'),
-        ch('Was meint das Basiskonzept „Struktur und Funktion“?', ['Der Bau passt zur Aufgabe.', 'Jede Zelle hat dieselbe Aufgabe.', 'Funktionen sind wichtiger als Strukturen.'], 0, 'Beispiel: Lockeres Schwammgewebe ↔ Gasaustausch.'),
         ch('Was ist ein Gewebe?', ['Eine Ansammlung gleichartiger Zellen', 'Ein einzelner Zellbestandteil', 'Eine Blattader'], 0, 'Z. B. Palisadengewebe aus gleichartigen Palisadenzellen.'),
       ] },
       { id: 'blatt-cam', title: 'CAM-Pflanzen (nur 8D)', mix: true, items: [
@@ -593,7 +559,7 @@ export const TOPICS = [
         'Wortgleichungen von Fotosynthese und Zellatmung aufschreiben können?',
         'Die drei Versuche (Apfelbaum, abgedeckte Blätter, grün-weiße Blätter) mit Ergebnis und Erklärung?',
         'Stärkenachweis: Entfärben, Iodlösung, blau-schwarz?',
-        'Pflanzenzelle zeichnen und beschriften (6 Bestandteile)?',
+        'Pflanzenzelle beschriften (Schema und Mikroskopbild, 6 Bestandteile)?',
         'Unabhängige/abhängige Variable, Konstante, Kontrollgruppe an einem Beispiel?',
         'Mikroskop beschriften, Bedienung in Schritten?',
         'Blattquerschnitt beschriften, jede Schicht mit Aufgabe?',
